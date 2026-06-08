@@ -1,0 +1,13 @@
+kit_id,kit_name,base_vehicle_id,engine_base_id,drive_type_id,sub_model_id,body_type_id,brake_abs_id,part_terminology_id,part_type_name,required,primary_part,backup_1,backup_2,kit_complete,has_flags
+KIT-BRAKE-FRONT,Front Brake Kit,12345,401,1,10,5,1,6030,Brake Rotor,True,BR-1001,BR-1001-ALT,,True,False
+KIT-BRAKE-FRONT,Front Brake Kit,12345,401,1,10,5,1,6031,Disc Brake Pad,True,BP-FWD-2001,BP-FWD-2001-ALT,,True,False
+KIT-BRAKE-FRONT,Front Brake Kit,12345,401,1,10,5,1,6032,Brake Hardware Kit,False,HW-3001,,,True,False
+KIT-BRAKE-FRONT,Front Brake Kit,12345,401,3,10,5,1,6030,Brake Rotor,True,BR-1001,BR-1001-ALT,,True,False
+KIT-BRAKE-FRONT,Front Brake Kit,12345,401,3,10,5,1,6031,Disc Brake Pad,True,BP-AWD-2002,BP-AWD-2002-ALT,,True,False
+KIT-BRAKE-FRONT,Front Brake Kit,12345,401,3,10,5,1,6032,Brake Hardware Kit,False,MISSING,,,True,False
+KIT-BRAKE-FRONT,Front Brake Kit,12345,401,3,10,5,2,6030,Brake Rotor,True,BR-HD-1005,,,True,False
+KIT-BRAKE-FRONT,Front Brake Kit,12345,401,3,10,5,2,6031,Disc Brake Pad,True,BP-AWD-2002,BP-AWD-2002-ALT,,True,False
+KIT-BRAKE-FRONT,Front Brake Kit,12345,401,3,10,5,2,6032,Brake Hardware Kit,False,MISSING,,,True,False
+KIT-BRAKE-FRONT,Front Brake Kit,99999,402,1,20,6,1,6030,Brake Rotor,True,BR-1003-NEW,,,True,True
+KIT-BRAKE-FRONT,Front Brake Kit,99999,402,1,20,6,1,6031,Disc Brake Pad,True,BP-2003,,,True,False
+KIT-BRAKE-FRONT,Front Brake Kit,99999,402,1,20,6,1,6032,Brake Hardware Kit,False,MISSING,,,True,False

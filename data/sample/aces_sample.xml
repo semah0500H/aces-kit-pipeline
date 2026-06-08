@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ACES version="3.2">
+
+  <!-- BV 12345: base-level rotor (no DriveType) — should match FWD and AWD -->
+  <App id="A001">
+    <BaseVehicle id="12345"/>
+    <EngineBase id="401"/>
+    <SubModel id="10"/>
+    <BodyType id="5"/>
+    <Qty>1</Qty>
+    <Part PartTerminologyID="6030" >BR-1001</Part>
+    <Position>1</Position>
+  </App>
+
+  <!-- BV 12345 FWD pad -->
+  <App id="A002">
+    <BaseVehicle id="12345"/>
+    <EngineBase id="401"/>
+    <DriveType id="1"/>
+    <SubModel id="10"/>
+    <BodyType id="5"/>
+    <Qty>1</Qty>
+    <Part PartTerminologyID="6031">BP-FWD-2001</Part>
+    <Position>1</Position>
+  </App>
+
+  <!-- BV 12345 AWD pad -->
+  <App id="A003">
+    <BaseVehicle id="12345"/>
+    <EngineBase id="401"/>
+    <DriveType id="3"/>
+    <SubModel id="10"/>
+    <BodyType id="5"/>
+    <Qty>1</Qty>
+    <Part PartTerminologyID="6031">BP-AWD-2002</Part>
+    <Position>1</Position>
+  </App>
+
+  <!-- BV 12345 FWD hardware -->
+  <App id="A004">
+    <BaseVehicle id="12345"/>
+    <EngineBase id="401"/>
+    <DriveType id="1"/>
+    <SubModel id="10"/>
+    <BodyType id="5"/>
+    <BrakeABS id="1"/>
+    <Qty>1</Qty>
+    <Part PartTerminologyID="6032">HW-3001</Part>
+    <Position>1</Position>
+  </App>
+
+  <!-- BV 12345 AWD HD rotor (BrakeABS id=2) — most specific, wins on HD config -->
+  <App id="A005">
+    <BaseVehicle id="12345"/>
+    <EngineBase id="401"/>
+    <DriveType id="3"/>
+    <SubModel id="10"/>
+    <BodyType id="5"/>
+    <BrakeABS id="2"/>
+    <Qty>1</Qty>
+    <Part PartTerminologyID="6030">BR-HD-1005</Part>
+    <Position>1</Position>
+  </App>
+
+  <!-- BV 99999: rotor with superseded part BR-1003 -->
+  <App id="A006">
+    <BaseVehicle id="99999"/>
+    <EngineBase id="402"/>
+    <DriveType id="1"/>
+    <SubModel id="20"/>
+    <BodyType id="6"/>
+    <BrakeABS id="1"/>
+    <Qty>1</Qty>
+    <Part PartTerminologyID="6030">BR-1003</Part>
+    <Position>1</Position>
+  </App>
+
+  <!-- BV 99999 pad -->
+  <App id="A007">
+    <BaseVehicle id="99999"/>
+    <EngineBase id="402"/>
+    <DriveType id="1"/>
+    <SubModel id="20"/>
+    <BodyType id="6"/>
+    <BrakeABS id="1"/>
+    <Qty>1</Qty>
+    <Part PartTerminologyID="6031">BP-2003</Part>
+    <Position>1</Position>
+  </App>
+
+  <!-- Interchange backup parts — registered in ACES so they pass re-validation -->
+  <App id="A008">
+    <BaseVehicle id="12345"/>
+    <EngineBase id="401"/>
+    <SubModel id="10"/>
+    <BodyType id="5"/>
+    <Qty>1</Qty>
+    <Part PartTerminologyID="6030">BR-1001-ALT</Part>
+    <Position>1</Position>
+  </App>
+
+  <App id="A009">
+    <BaseVehicle id="12345"/>
+    <EngineBase id="401"/>
+    <DriveType id="1"/>
+    <SubModel id="10"/>
+    <BodyType id="5"/>
+    <Qty>1</Qty>
+    <Part PartTerminologyID="6031">BP-FWD-2001-ALT</Part>
+    <Position>1</Position>
+  </App>
+
+  <App id="A010">
+    <BaseVehicle id="12345"/>
+    <EngineBase id="401"/>
+    <DriveType id="3"/>
+    <SubModel id="10"/>
+    <BodyType id="5"/>
+    <Qty>1</Qty>
+    <Part PartTerminologyID="6031">BP-AWD-2002-ALT</Part>
+    <Position>1</Position>
+  </App>
+
+  <!-- BR-WRONGFIT-9001: listed in interchange but NO fitting application -->
+  <!-- This part should be rejected by the ACES re-validation gate -->
+
+  <!-- BR-1003-NEW: the supersession target -->
+  <App id="A011">
+    <BaseVehicle id="99999"/>
+    <EngineBase id="402"/>
+    <DriveType id="1"/>
+    <SubModel id="20"/>
+    <BodyType id="6"/>
+    <BrakeABS id="1"/>
+    <Qty>1</Qty>
+    <Part PartTerminologyID="6030">BR-1003-NEW</Part>
+    <Position>1</Position>
+  </App>
+
+</ACES>

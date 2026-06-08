@@ -1,0 +1,2 @@
+kit_id,kit_name,vehicle_config,part_type_name,issue_type,detail
+KIT-BRAKE-FRONT,Front Brake Kit,BV99999 | engine_base=402 | drive_type=1 | sub_model=20 | body_type=6 | brake_abs=1,Brake Rotor,SUPERSESSION_RESOLVED,BR-1003 -> BR-1003-NEW

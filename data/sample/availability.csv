@@ -1,0 +1,13 @@
+part_number,stock_qty,orderable,superseded_by
+BR-1001,50,true,
+BR-1001-ALT,30,true,
+BR-WRONGFIT-9001,999,true,
+BP-FWD-2001,40,true,
+BP-FWD-2001-ALT,20,true,
+BP-AWD-2002,35,true,
+BP-AWD-2002-ALT,15,true,
+HW-3001,100,true,
+BR-HD-1005,25,true,
+BR-1003,0,false,BR-1003-NEW
+BR-1003-NEW,45,true,
+BP-2003,60,true,

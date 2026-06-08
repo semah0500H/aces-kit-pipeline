@@ -1,0 +1,4 @@
+kit_id,kit_name,part_type_id,part_type_name,required
+KIT-BRAKE-FRONT,Front Brake Kit,6030,Brake Rotor,True
+KIT-BRAKE-FRONT,Front Brake Kit,6031,Disc Brake Pad,True
+KIT-BRAKE-FRONT,Front Brake Kit,6032,Brake Hardware Kit,False

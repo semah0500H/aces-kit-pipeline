@@ -1,0 +1,5 @@
+base_vehicle_id,engine_base_id,drive_type_id,sub_model_id,body_type_id,brake_abs_id
+12345,401,1,10,5,1
+12345,401,3,10,5,1
+12345,401,3,10,5,2
+99999,402,1,20,6,1
